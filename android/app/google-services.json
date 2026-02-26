@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "472029689314",
+    "project_id": "cinemabooking-4636a",
+    "storage_bucket": "cinemabooking-4636a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:472029689314:android:982ae5274c1d29c42135bb",
+        "android_client_info": {
+          "package_name": "com.example.cinema_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuEo3QEXTvTKZ8mRGfHM8a3M2qykKwzLo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
